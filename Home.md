@@ -1,6 +1,6 @@
 # Backpropagation Neural Network
 ## Description
-This is a neural network made with python, this .py file is fully writen in python and only python
+A neural network code fully writen in python
 
 ## Instalation
 Just download the file "Neural-Network.py" and add it into your project folder<br>
